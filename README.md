@@ -1,2 +1,24 @@
-# Weather-Forecast-Web-Application
-Built a real-time weather application to fetch and display dynamic weather data using APIs. Designed responsive UI and handled user input with dynamic updates using JavaScript.
+# 🌦️ Weather Forecast Web Application
+
+A responsive weather forecast web application that provides real-time weather data using API integration. Users can search for any city and view current weather conditions dynamically.
+
+---
+
+## 🚀 Features
+
+- Search weather by city name  
+- Displays temperature, humidity, and conditions  
+- Real-time data using API  
+- Responsive user interface  
+- Dynamic updates using JavaScript  
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML  
+- CSS  
+- JavaScript  
+- Weather API  
+
+---
